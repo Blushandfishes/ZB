@@ -1,0 +1,2012 @@
+{
+  "date": "2026-12-12",
+  "source": "L_ZB_City_EnterableBuildings.json",
+  "scope": "入口和楼梯分别试走，楼梯覆盖目标平台。历史过槛不代表整栋可进入。无候选和保留项未判定为已通过。",
+  "summary": {
+    "entrance": {
+      "本轮往返": 30,
+      "历史过槛": 36,
+      "本轮修复往返": 8,
+      "候选保留": 31,
+      "前轮往返": 10,
+      "无候选": 57
+    },
+    "stairs": {
+      "无已识别梯段": 127,
+      "本轮往返": 28,
+      "前轮往返": 10,
+      "保留未打通": 7
+    }
+  },
+  "buildings": [
+    {
+      "id": "B001",
+      "actor": "SM_Bld_Industrial_Small_014",
+      "candidate_count": 1,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "OtherEntries / B001"
+    },
+    {
+      "id": "B002",
+      "actor": "SM_Bld_Industrial_Small_012",
+      "candidate_count": 1,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "OtherEntries / B002"
+    },
+    {
+      "id": "B003",
+      "actor": "SM_Bld_Lighthouse_01",
+      "candidate_count": 5,
+      "entrance": "历史过槛",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B004",
+      "actor": "SM_Bld_HighRise_Large_01_Interior_Base_012",
+      "candidate_count": 10,
+      "entrance": "本轮修复往返",
+      "stairs": "本轮往返",
+      "entry_test": "FinalEntries / B004",
+      "stair_test": "FinalStairs / B004up",
+      "additional_upper_test": "UpperWalk / B004up",
+      "stair_flights_sampled": 14,
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 7,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "HighB / B004"
+        ]
+      },
+      "focus_indoor_review": {
+        "floors": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "route_passed": 33,
+        "route_unpassed": 0,
+        "case_handling": {
+          "open_coverage": "一至七层。首层主要室内区域，二至七层主区及两侧长廊。",
+          "protected_or_unconfirmed": [
+            "首层 B004_003、B004_004 为实体分隔",
+            "B004_005 无胶囊净空",
+            "B004_015 目标周边有窗边植被和结构分隔，未确认可用开放连接。原生与复杂扫掠均命中同一植被组件，扩区绕行未连通。",
+            "屋顶边界"
+          ]
+        },
+        "routes": [
+          "B004-L01-B004_001",
+          "B004-L01-B004_002",
+          "B004-L01-B004_006",
+          "B004-L01-B004_007",
+          "B004-L01-B004_008",
+          "B004-L01-B004_009",
+          "B004-L01-B004_010",
+          "B004-L01-B004_011",
+          "B004-L01-B004_012",
+          "B004-L01-B004_013",
+          "B004-L01-B004_014",
+          "B004-L01-B004_016",
+          "B004-L01-B004_017",
+          "B004-L01-B004_018",
+          "B004-L01-B004_019",
+          "B004-L02-B004_020",
+          "B004-L03-B004_021",
+          "B004-L04-B004_022",
+          "B004-L05-B004_023",
+          "B004-L06-B004_024",
+          "B004-L07-B004_025",
+          "B004-L02-side1",
+          "B004-L02-side2",
+          "B004-L03-side1",
+          "B004-L03-side2",
+          "B004-L04-side1",
+          "B004-L04-side2",
+          "B004-L05-side1",
+          "B004-L05-side2",
+          "B004-L06-side1",
+          "B004-L06-side2",
+          "B004-L07-side1",
+          "B004-L07-side2"
+        ],
+        "unpassed": []
+      }
+    },
+    {
+      "id": "B005",
+      "actor": "SM_Bld_Commercial_Medium_012",
+      "candidate_count": 4,
+      "entrance": "本轮往返",
+      "stairs": "本轮往返",
+      "entry_test": "Baseline / B005",
+      "stair_test": "FinalStairs2 / B005up",
+      "stair_flights_sampled": 4,
+      "slope_deg": 39.0,
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 5,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "Shops / B005"
+        ]
+      }
+    },
+    {
+      "id": "B006",
+      "actor": "SM_Bld_Bunker_Entrance_01",
+      "candidate_count": 4,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Generic_Ground_043",
+        "SM_Generic_Ground_Flat_0159",
+        "SM_Env_Rock_0322"
+      ]
+    },
+    {
+      "id": "B007",
+      "actor": "SM_Bld_HighRise_Medium_01_Interior_Base_01",
+      "candidate_count": 5,
+      "entrance": "前轮往返",
+      "stairs": "本轮往返",
+      "stair_test": "FinalStairs / B007up",
+      "stair_flights_sampled": 18,
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 9,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "HighC / B007"
+        ],
+        "local_retest": "SupportRetest_B007"
+      }
+    },
+    {
+      "id": "B008",
+      "actor": "SM_Bld_Commercial_Small_015",
+      "candidate_count": 1,
+      "entrance": "历史过槛",
+      "stairs": "前轮往返"
+    },
+    {
+      "id": "B009",
+      "actor": "SM_Bld_Motel_01",
+      "candidate_count": 12,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Bld_Motel_01",
+        "SM_Bld_Motel_Door_04_3691",
+        "SM_Bld_Motel_Door_08_3697"
+      ],
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 2,
+        "status": "外梯至二层外廊往返",
+        "tests": [
+          "Access / B009W",
+          "Access / B009E"
+        ]
+      }
+    },
+    {
+      "id": "B010",
+      "actor": "SM_Bld_Commercial_Large_013",
+      "candidate_count": 4,
+      "entrance": "历史过槛",
+      "stairs": "本轮往返",
+      "stair_test": "FinalStairs2 / B010up",
+      "stair_flights_sampled": 8,
+      "slope_deg": 39.0,
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 9,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "Offices / B010"
+        ]
+      },
+      "focus_indoor_review": {
+        "floors": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "route_passed": 10,
+        "route_unpassed": 0,
+        "case_handling": {
+          "open_coverage": "一至九层。开放办公区域、连层走廊和梯厅。利用已有门洞绕行到首层办公区。",
+          "protected_or_unconfirmed": [
+            "上部护栏和屋顶边界"
+          ]
+        },
+        "routes": [
+          "B010-L03-office",
+          "B010-L04-office",
+          "B010-L05-office",
+          "B010-L06-office",
+          "B010-L07-office",
+          "B010-L01-floor_edge_1",
+          "B010-L02-B010_004",
+          "B010-L08-B010_010",
+          "B010-L09-B010_011",
+          "B010-L01-B010_001"
+        ],
+        "unpassed": []
+      }
+    },
+    {
+      "id": "B011",
+      "actor": "SM_Bld_Quarantine_DomeTent_0110",
+      "candidate_count": 4,
+      "entrance": "历史过槛",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B012",
+      "actor": "SM_Bld_Market_Medium_01",
+      "candidate_count": 9,
+      "entrance": "历史过槛",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B013",
+      "actor": "SM_Bld_Quarantine_DomeTent_019",
+      "candidate_count": 4,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Generic_Ground_Flat_0159",
+        "SM_Bld_Quarantine_DomeTent_015",
+        "SM_Bld_Quarantine_DomeTent_017"
+      ]
+    },
+    {
+      "id": "B014",
+      "actor": "SM_Bld_Quarantine_DomeTent_018",
+      "candidate_count": 4,
+      "entrance": "历史过槛",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B015",
+      "actor": "SM_Bld_Industrial_Medium_01",
+      "candidate_count": 2,
+      "entrance": "历史过槛",
+      "stairs": "前轮往返"
+    },
+    {
+      "id": "B016",
+      "actor": "SM_Bld_Junk_Shelter_022",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B017",
+      "actor": "SM_Bld_Junk_Shelter_041",
+      "candidate_count": 1,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Prop_Toilet_Junk_01"
+      ]
+    },
+    {
+      "id": "B018",
+      "actor": "SM_Bld_Quarantine_DomeTent_017",
+      "candidate_count": 4,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Bld_Quarantine_DomeTent_017"
+      ]
+    },
+    {
+      "id": "B019",
+      "actor": "SM_Bld_HighRise_Medium_01_Interior_Base_015",
+      "candidate_count": 7,
+      "entrance": "前轮往返",
+      "stairs": "本轮往返",
+      "stair_test": "FinalStairs / B019up",
+      "stair_flights_sampled": 6,
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 3,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "HighA / B019"
+        ],
+        "boundary": "上一层为损毁楼层，保留原碰撞边界"
+      }
+    },
+    {
+      "id": "B020",
+      "actor": "SM_Bld_Quarantine_DomeTent_015",
+      "candidate_count": 4,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Bld_Quarantine_DomeTent_0112",
+        "SM_Bld_Quarantine_DomeTent_018",
+        "SM_Bld_Quarantine_Tent_02"
+      ]
+    },
+    {
+      "id": "B021",
+      "actor": "SM_Bld_Quarantine_DomeTent_016",
+      "candidate_count": 4,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Bld_Quarantine_DomeTent_015",
+        "SM_Bld_Quarantine_DomeTent_016",
+        "SM_Bld_Quarantine_Tent_02"
+      ]
+    },
+    {
+      "id": "B022",
+      "actor": "SM_Bld_Junk_Shelter_033",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B023",
+      "actor": "SM_Bld_Quarantine_DomeTent_0112",
+      "candidate_count": 4,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Bld_HighRise_Medium_01_Interior_Base_015",
+        "SM_Bld_Quarantine_DomeTent_0111",
+        "SM_Bld_Quarantine_DomeTent_018"
+      ]
+    },
+    {
+      "id": "B024",
+      "actor": "SM_Bld_Industrial_Large_011",
+      "candidate_count": 3,
+      "entrance": "历史过槛",
+      "stairs": "本轮往返",
+      "stair_test": "FinalStairs2 / B024up",
+      "stair_flights_sampled": 3,
+      "slope_deg": 39.0,
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 4,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "Shops / B024"
+        ]
+      }
+    },
+    {
+      "id": "B025",
+      "actor": "SM_Bld_Motel_011",
+      "candidate_count": 10,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Bld_Motel_Door_08",
+        "SM_Bld_Motel_011",
+        "SM_Bld_Motel_Door_04"
+      ],
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 2,
+        "status": "外梯至二层外廊往返",
+        "tests": [
+          "Access / B025N",
+          "Access / B025S"
+        ]
+      }
+    },
+    {
+      "id": "B026",
+      "actor": "SM_Bld_Quarantine_Tent_01",
+      "candidate_count": 2,
+      "entrance": "历史过槛",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B027",
+      "actor": "SM_Bld_Quarantine_Tent_031",
+      "candidate_count": 4,
+      "entrance": "历史过槛",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B028",
+      "actor": "SM_Bld_Quarantine_Tent_022",
+      "candidate_count": 4,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Bld_Quarantine_Tent_031",
+        "SM_Prop_BodyBag_Pile_01_8608",
+        "SM_Bld_Quarantine_Tent_022"
+      ]
+    },
+    {
+      "id": "B029",
+      "actor": "SM_Bld_Quarantine_Tent_02",
+      "candidate_count": 4,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Bld_Quarantine_Tent_01",
+        "SM_Bld_Quarantine_DomeTent_016",
+        "SM_Prop_BodyBag_017"
+      ]
+    },
+    {
+      "id": "B030",
+      "actor": "SM_Bld_Quarantine_DomeTent_0111",
+      "candidate_count": 4,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Bld_HighRise_Medium_01_Interior_Base_015",
+        "SM_Bld_RadioTower_011",
+        "SM_Bld_Quarantine_DomeTent_0111"
+      ]
+    },
+    {
+      "id": "B031",
+      "actor": "SM_Bld_Diner_01",
+      "candidate_count": 7,
+      "entrance": "历史过槛",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B032",
+      "actor": "SM_Bld_Industrial_Small_011_3276",
+      "candidate_count": 1,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Bld_Industrial_Small_01_Door_01_3718"
+      ]
+    },
+    {
+      "id": "B033",
+      "actor": "SM_Bld_Commercial_Small_013",
+      "candidate_count": 1,
+      "entrance": "历史过槛",
+      "stairs": "前轮往返"
+    },
+    {
+      "id": "B034",
+      "actor": "SM_Bld_Shop_Medium_021",
+      "candidate_count": 3,
+      "entrance": "历史过槛",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B035",
+      "actor": "SM_Bld_Quarantine_Tent_014",
+      "candidate_count": 2,
+      "entrance": "历史过槛",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B036",
+      "actor": "SM_Bld_Military_Tent_Preset_01",
+      "candidate_count": 5,
+      "entrance": "历史过槛",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B037",
+      "actor": "SM_Env_Tunnel_Entrance_011",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B038",
+      "actor": "SM_Bld_HighRise_Large_01_Interior_Base_011",
+      "candidate_count": 10,
+      "entrance": "本轮修复往返",
+      "stairs": "本轮往返",
+      "entry_test": "FinalEntries / B038",
+      "stair_test": "FinalStairs / B038up",
+      "stair_flights_sampled": 10,
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 5,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "Repeat / B038"
+        ],
+        "local_retest": "SupportRetest_B038"
+      }
+    },
+    {
+      "id": "B039",
+      "actor": "SM_Bld_Trailer_0111",
+      "candidate_count": 2,
+      "entrance": "本轮修复往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "FinalEntries / B039"
+    },
+    {
+      "id": "B040",
+      "actor": "SM_Bld_Industrial_Small_011",
+      "candidate_count": 1,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "OtherEntries / B040"
+    },
+    {
+      "id": "B041",
+      "actor": "SM_Bld_Industrial_Small_01",
+      "candidate_count": 1,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "OtherEntries / B041"
+    },
+    {
+      "id": "B042",
+      "actor": "SM_Bld_Trailer_023",
+      "candidate_count": 3,
+      "entrance": "前轮往返",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B043",
+      "actor": "SM_Bld_Shop_Small_011",
+      "candidate_count": 2,
+      "entrance": "候选保留",
+      "stairs": "保留未打通",
+      "sampled_initial_hits": [
+        "SM_Bld_Shop_Small_011",
+        "SM_Bld_Door_Barricaded_042"
+      ],
+      "stair_flights_sampled": 1,
+      "note": "杂物墙和封板保留。"
+    },
+    {
+      "id": "B044",
+      "actor": "SM_Bld_Shop_Medium_011",
+      "candidate_count": 1,
+      "entrance": "历史过槛",
+      "stairs": "本轮往返",
+      "stair_test": "FinalStairs2 / B044up",
+      "stair_flights_sampled": 1,
+      "slope_deg": 46.0
+    },
+    {
+      "id": "B045",
+      "actor": "SM_Bld_Commercial_Medium_011",
+      "candidate_count": 4,
+      "entrance": "本轮往返",
+      "stairs": "本轮往返",
+      "entry_test": "Baseline / B045",
+      "stair_test": "FinalStairs2 / B045up",
+      "stair_flights_sampled": 4,
+      "slope_deg": 39.0,
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 5,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "Shops / B045"
+        ]
+      }
+    },
+    {
+      "id": "B046",
+      "actor": "SM_Bld_Junk_Shelter_03",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B047",
+      "actor": "SM_Bld_Shop_Small_031",
+      "candidate_count": 4,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Bld_Shop_Small_03_Door_02_3549",
+        "SM_Bld_Shop_Small_031"
+      ]
+    },
+    {
+      "id": "B048",
+      "actor": "SM_Bld_Junk_Shelter_02",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B049",
+      "actor": "SM_Bld_Shop_Large_01",
+      "candidate_count": 9,
+      "entrance": "本轮往返",
+      "stairs": "本轮往返",
+      "entry_test": "Baseline / B049",
+      "stair_test": "FinalStairs2 / B049up",
+      "stair_flights_sampled": 2,
+      "slope_deg": 44.0,
+      "note": "保留正面封板，另一路线通行。",
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 3,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "Shops / B049"
+        ]
+      }
+    },
+    {
+      "id": "B050",
+      "actor": "SM_Bld_Shop_Large_027",
+      "candidate_count": 2,
+      "entrance": "历史过槛",
+      "stairs": "前轮往返"
+    },
+    {
+      "id": "B051",
+      "actor": "SM_Prop_Shipping_Container_01",
+      "candidate_count": 6,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Prop_Shipping_Container_Door_03",
+        "SM_Prop_Shipping_Container_Door_01",
+        "SM_Prop_Shipping_Container_Door_04"
+      ]
+    },
+    {
+      "id": "B052",
+      "actor": "SM_Bld_Junk_Shelter_01",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B053",
+      "actor": "SM_Bld_House_01",
+      "candidate_count": 4,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "ExtraBaseline / B053"
+    },
+    {
+      "id": "B054",
+      "actor": "SM_Prop_Shipping_Container_0314",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B055",
+      "actor": "SM_Prop_Shipping_Container_0315",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B056",
+      "actor": "SM_Bld_House_Burnt_01_3274",
+      "candidate_count": 2,
+      "entrance": "候选保留",
+      "stairs": "保留未打通",
+      "sampled_initial_hits": [
+        "SM_Bld_House_Burnt_01_Barricades_01_3712"
+      ],
+      "stair_flights_sampled": 1,
+      "note": "烧毁房屋的路障保留。"
+    },
+    {
+      "id": "B057",
+      "actor": "SM_Bld_House_02",
+      "candidate_count": 5,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "FinalEntries / B057"
+    },
+    {
+      "id": "B058",
+      "actor": "SM_Prop_Shipping_Container_011",
+      "candidate_count": 8,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "ExtraBaseline / B058"
+    },
+    {
+      "id": "B059",
+      "actor": "SM_Bld_Trailer_015",
+      "candidate_count": 2,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "OtherEntries / B059"
+    },
+    {
+      "id": "B060",
+      "actor": "SM_Prop_Shipping_Container_02",
+      "candidate_count": 1,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Prop_Shipping_Container_02"
+      ]
+    },
+    {
+      "id": "B061",
+      "actor": "SM_Bld_House_03",
+      "candidate_count": 1,
+      "entrance": "历史过槛",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B062",
+      "actor": "SM_Bld_Shop_Medium_012",
+      "candidate_count": 3,
+      "entrance": "本轮往返",
+      "stairs": "本轮往返",
+      "entry_test": "FinalEntries / B062sideup",
+      "stair_test": "FinalStairs / B062up",
+      "third_person": "TPS / B062up",
+      "stair_flights_sampled": 1,
+      "slope_deg": 46.0,
+      "note": "从街面经垃圾堆旁绕行到开放门，未移动垃圾堆。"
+    },
+    {
+      "id": "B063",
+      "actor": "SM_Bld_Apartment_011",
+      "candidate_count": 1,
+      "entrance": "候选保留",
+      "stairs": "保留未打通",
+      "sampled_initial_hits": [
+        "SM_Bld_Shop_Medium_012"
+      ],
+      "stair_flights_sampled": 2,
+      "note": "候选入口被相邻 B062 墙体挡住，未确认其他开放入口。"
+    },
+    {
+      "id": "B064",
+      "actor": "SM_Bld_Trailer_017",
+      "candidate_count": 2,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "OtherEntries / B064"
+    },
+    {
+      "id": "B065",
+      "actor": "SM_Prop_Shipping_Container_032_7611",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B066",
+      "actor": "SM_Prop_Shipping_Container_0213",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B067",
+      "actor": "SM_Bld_Trailer_02",
+      "candidate_count": 3,
+      "entrance": "前轮往返",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B068",
+      "actor": "SM_Prop_Shipping_Container_03",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B069",
+      "actor": "SM_Bld_Shop_Large_02",
+      "candidate_count": 3,
+      "entrance": "历史过槛",
+      "stairs": "前轮往返"
+    },
+    {
+      "id": "B070",
+      "actor": "SM_Prop_Shipping_Container_033",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B071",
+      "actor": "SM_Bld_Trailer_022",
+      "candidate_count": 3,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "FinalEntries / B071"
+    },
+    {
+      "id": "B072",
+      "actor": "SM_Prop_Shipping_Container_034",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B073",
+      "actor": "SM_Bld_Trailer_018",
+      "candidate_count": 5,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Bld_Trailer_Interior_01_3436",
+        "SM_Bld_Door_05",
+        "SM_Bld_Trailer_018"
+      ]
+    },
+    {
+      "id": "B074",
+      "actor": "SM_Bld_Junk_Shelter_04",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B075",
+      "actor": "SM_Prop_Shipping_Container_031",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B076",
+      "actor": "SM_Bld_Shop_Small_012",
+      "candidate_count": 1,
+      "entrance": "本轮往返",
+      "stairs": "本轮往返",
+      "entry_test": "Baseline / B076",
+      "stair_test": "FinalStairs2 / B076up",
+      "stair_flights_sampled": 1,
+      "slope_deg": 43.0,
+      "note": "西侧开放入口可进出。",
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 2,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "Access / B076"
+        ]
+      }
+    },
+    {
+      "id": "B077",
+      "actor": "SM_Prop_Shipping_Container_021_7591",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B078",
+      "actor": "SM_Bld_HighRise_Medium_01_Interior_Base_012",
+      "candidate_count": 7,
+      "entrance": "前轮往返",
+      "stairs": "本轮往返",
+      "stair_test": "StairRetry2 / B078up",
+      "stair_flights_sampled": 18,
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 9,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "HighA / B078"
+        ],
+        "boundary": "上一层为损毁楼层，保留原碰撞边界",
+        "local_retest": "SupportRetest_B078"
+      },
+      "focus_indoor_review": {
+        "floors": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "route_passed": 19,
+        "route_unpassed": 1,
+        "case_handling": {
+          "open_coverage": "一至九层。二至九层均走通主区与侧廊。",
+          "protected_or_unconfirmed": [
+            "首层 B078_002 为实体分隔",
+            "首层 B078_003 的候选折角由现场实体墙终止，附近候选外门及加密扫掠未找到正常连接",
+            "九层以上的损毁段"
+          ],
+          "failed_route_disposition": {
+            "B078-L01-B078_003": "实体墙阻挡。"
+          }
+        },
+        "routes": [
+          "B078-L01-B078_001",
+          "B078-L01-B078_004",
+          "B078-L01-B078_005",
+          "B078-L02-B078_006",
+          "B078-L03-B078_007",
+          "B078-L04-B078_008",
+          "B078-L05-B078_009",
+          "B078-L06-B078_010",
+          "B078-L07-B078_011",
+          "B078-L08-B078_012",
+          "B078-L09-B078_013",
+          "B078-L02-side1",
+          "B078-L03-side1",
+          "B078-L04-side1",
+          "B078-L05-side1",
+          "B078-L06-side1",
+          "B078-L07-side1",
+          "B078-L08-side1",
+          "B078-L09-side1"
+        ],
+        "unpassed": [
+          "B078-L01-B078_003"
+        ]
+      }
+    },
+    {
+      "id": "B079",
+      "actor": "SM_Bld_Trailer_0113",
+      "candidate_count": 2,
+      "entrance": "本轮修复往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "FinalEntries / B079"
+    },
+    {
+      "id": "B080",
+      "actor": "SM_Bld_Shop_Medium_013",
+      "candidate_count": 1,
+      "entrance": "候选保留",
+      "stairs": "保留未打通",
+      "sampled_initial_hits": [
+        "SM_Bld_Shop_Large_024"
+      ],
+      "stair_flights_sampled": 1,
+      "note": "候选入口在 B085 墙后，未确认街道与门洞连通。"
+    },
+    {
+      "id": "B081",
+      "actor": "SM_Bld_Trailer_019",
+      "candidate_count": 2,
+      "entrance": "本轮修复往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "FinalEntries / B081"
+    },
+    {
+      "id": "B082",
+      "actor": "SM_Bld_Shop_Small_01",
+      "candidate_count": 4,
+      "entrance": "候选保留",
+      "stairs": "保留未打通",
+      "sampled_initial_hits": [
+        "SM_Bld_Shop_Small_01",
+        "SM_Bld_Door_Barricaded_05_3059",
+        "SM_Bld_Door_Barricaded_071"
+      ],
+      "stair_flights_sampled": 1,
+      "note": "封板保留。"
+    },
+    {
+      "id": "B083",
+      "actor": "SM_Bld_Trailer_012",
+      "candidate_count": 2,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "Baseline / B083"
+    },
+    {
+      "id": "B084",
+      "actor": "SM_Bld_Junk_Shelter_03_3147",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B085",
+      "actor": "SM_Bld_Shop_Large_024",
+      "candidate_count": 2,
+      "entrance": "本轮修复往返",
+      "stairs": "本轮往返",
+      "entry_test": "FinalEntries / B085",
+      "stair_test": "FinalStairs / B085up",
+      "street_to_upper_floor": "Connected / B085up",
+      "third_person": "TPS / B085",
+      "stair_flights_sampled": 1,
+      "slope_deg": 55.0,
+      "note": "东门通行，西门栅栏保持。门外垃圾堆缩小并移回同一墙角，避开 B080。",
+      "focus_indoor_review": {
+        "floors": [
+          1,
+          2
+        ],
+        "route_passed": 5,
+        "route_unpassed": 1,
+        "case_handling": {
+          "open_coverage": "由东门经首层营业区及楼梯旁通道，实走二层侧廊。",
+          "protected_or_unconfirmed": [
+            "西门栅栏",
+            "首层 B085_002 几何分隔"
+          ],
+          "failed_route_disposition": {
+            "B085-L01-deep": "首轮路线经过楼梯上行。以 B085-L01-stair-side 沿首层绕行复测通过。"
+          }
+        },
+        "routes": [
+          "B085-L02-B085_003",
+          "B085-L01-east-room",
+          "B085-L01-west-room",
+          "B085-L02-side",
+          "B085-L01-stair-side"
+        ],
+        "unpassed": [
+          "B085-L01-deep"
+        ]
+      }
+    },
+    {
+      "id": "B086",
+      "actor": "SM_Prop_Shipping_Container_01_7582",
+      "candidate_count": 8,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "ExtraBaseline / B086"
+    },
+    {
+      "id": "B087",
+      "actor": "SM_Bld_Church_01",
+      "candidate_count": 11,
+      "entrance": "历史过槛",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B088",
+      "actor": "SM_Bld_House_011",
+      "candidate_count": 3,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "ExtraBaseline / B088"
+    },
+    {
+      "id": "B089",
+      "actor": "SM_Bld_House_021",
+      "candidate_count": 9,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "Baseline / B089"
+    },
+    {
+      "id": "B090",
+      "actor": "SM_Bld_Shop_Medium_01",
+      "candidate_count": 5,
+      "entrance": "候选保留",
+      "stairs": "保留未打通",
+      "sampled_initial_hits": [
+        "SM_Bld_Shop_Medium_01",
+        "SM_Bld_Door_Barricaded_09",
+        "SM_Bld_Door_Barricaded_04_3085"
+      ],
+      "stair_flights_sampled": 1,
+      "note": "半开门为 Barricaded 组件，保留门和原通行限制。"
+    },
+    {
+      "id": "B091",
+      "actor": "SM_Bld_Trailer_021",
+      "candidate_count": 3,
+      "entrance": "前轮往返",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B092",
+      "actor": "SM_Bld_House_Burnt_01",
+      "candidate_count": 2,
+      "entrance": "候选保留",
+      "stairs": "保留未打通",
+      "sampled_initial_hits": [
+        "SM_Bld_House_Burnt_01_Barricades_01"
+      ],
+      "stair_flights_sampled": 1,
+      "note": "烧毁房屋的路障保留。"
+    },
+    {
+      "id": "B093",
+      "actor": "SM_Bld_Cafe_01",
+      "candidate_count": 1,
+      "entrance": "历史过槛",
+      "stairs": "前轮往返"
+    },
+    {
+      "id": "B094",
+      "actor": "SM_Bld_House_012",
+      "candidate_count": 7,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "ExtraBaseline / B094"
+    },
+    {
+      "id": "B095",
+      "actor": "SM_Bld_Commercial_Small_01",
+      "candidate_count": 1,
+      "entrance": "历史过槛",
+      "stairs": "前轮往返"
+    },
+    {
+      "id": "B096",
+      "actor": "SM_Bld_HighRise_Medium_01_Interior_Base_011",
+      "candidate_count": 5,
+      "entrance": "前轮往返",
+      "stairs": "本轮往返",
+      "stair_test": "FinalStairs / B096up",
+      "stair_flights_sampled": 18,
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 9,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "HighC / B096"
+        ],
+        "local_retest": "SupportRetest_B096"
+      }
+    },
+    {
+      "id": "B097",
+      "actor": "SM_Bld_Trailer_01",
+      "candidate_count": 4,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Bld_Trailer_01",
+        "SM_Bld_Trailer_Interior_01",
+        "SM_Bld_Door_09"
+      ]
+    },
+    {
+      "id": "B098",
+      "actor": "SM_Bld_Shop_Small_02",
+      "candidate_count": 4,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Bld_Shop_Small_02",
+        "SM_Prop_Pallet_02_6518",
+        "SM_Bld_Door_Barricaded_07_3090"
+      ]
+    },
+    {
+      "id": "B099",
+      "actor": "SM_Bld_Trailer_0110",
+      "candidate_count": 2,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "Baseline / B099"
+    },
+    {
+      "id": "B100",
+      "actor": "SM_Bld_Apartment_01",
+      "candidate_count": 1,
+      "entrance": "历史过槛",
+      "stairs": "本轮往返",
+      "stair_test": "FinalStairs2 / B100up",
+      "stair_flights_sampled": 2,
+      "slope_deg": 46.0,
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 3,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "Shops / B100"
+        ]
+      },
+      "focus_indoor_review": {
+        "floors": [
+          1,
+          2,
+          3
+        ],
+        "route_passed": 5,
+        "route_unpassed": 0,
+        "case_handling": {
+          "open_coverage": "一至三层。通过已实走的首层街面入口，验证主室、梯脚小区和二三层房间。",
+          "protected_or_unconfirmed": [
+            "首层 B100_003 几何分隔"
+          ]
+        },
+        "routes": [
+          "B100-L02-B100_004",
+          "B100-L03-B100_005",
+          "B100-L01-street-room",
+          "B100-L03-side",
+          "B100-L01-foot-alcove"
+        ],
+        "unpassed": []
+      }
+    },
+    {
+      "id": "B101",
+      "actor": "SM_Bld_Commercial_Large_01",
+      "candidate_count": 4,
+      "entrance": "历史过槛",
+      "stairs": "本轮往返",
+      "stair_test": "FinalStairs2 / B101up",
+      "stair_flights_sampled": 8,
+      "slope_deg": 39.0,
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 9,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "Offices / B101"
+        ]
+      }
+    },
+    {
+      "id": "B102",
+      "actor": "SM_Bld_Shop_Large_026",
+      "candidate_count": 4,
+      "entrance": "历史过槛",
+      "stairs": "前轮往返"
+    },
+    {
+      "id": "B103",
+      "actor": "SM_Bld_Shop_Medium_014",
+      "candidate_count": 1,
+      "entrance": "历史过槛",
+      "stairs": "本轮往返",
+      "stair_test": "FinalStairs2 / B103up",
+      "stair_flights_sampled": 1,
+      "slope_deg": 46.0
+    },
+    {
+      "id": "B104",
+      "actor": "SM_Bld_Shop_Medium_02",
+      "candidate_count": 3,
+      "entrance": "历史过槛",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B105",
+      "actor": "SM_Bld_Junk_Shelter_021",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B106",
+      "actor": "SM_Prop_Wall_Junk_Container_01",
+      "candidate_count": 3,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "OtherEntries / B106"
+    },
+    {
+      "id": "B107",
+      "actor": "SM_Prop_Shipping_Container_02_7588",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B108",
+      "actor": "SM_Prop_Shipping_Container_03_7605",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B109",
+      "actor": "SM_Prop_Shipping_Container_021",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B110",
+      "actor": "SM_Bld_Junk_Shelter_012",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B111",
+      "actor": "SM_Bld_AutoRepair_01",
+      "candidate_count": 6,
+      "entrance": "前轮往返",
+      "stairs": "无已识别梯段",
+      "focus_indoor_review": {
+        "floors": [
+          1
+        ],
+        "route_passed": 5,
+        "route_unpassed": 0,
+        "case_handling": {
+          "open_coverage": "开放车道至车间，北侧和后部工位，以及穿过原内门进入南侧房间。",
+          "protected_or_unconfirmed": [
+            "北侧关闭的 Door_02 卷帘"
+          ]
+        },
+        "routes": [
+          "B111-L01-B111_001",
+          "B111-L01-street-bays",
+          "B111-L01-north-bay",
+          "B111-L01-rear-bays",
+          "B111-L01-south-room"
+        ],
+        "unpassed": []
+      }
+    },
+    {
+      "id": "B112",
+      "actor": "SM_Bld_Junk_Shelter_032_3339",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B113",
+      "actor": "SM_Prop_Wall_Junk_Container_Entrance_01_8047",
+      "candidate_count": 4,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "OtherEntries / B113"
+    },
+    {
+      "id": "B114",
+      "actor": "SM_Prop_Shipping_Container_031_7608",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B115",
+      "actor": "SM_Prop_Shipping_Container_037",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B116",
+      "actor": "SM_Bld_Industrial_Large_01",
+      "candidate_count": 3,
+      "entrance": "历史过槛",
+      "stairs": "本轮往返",
+      "stair_test": "FinalStairs2 / B116up",
+      "stair_flights_sampled": 3,
+      "slope_deg": 39.0,
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 4,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "Shops / B116"
+        ]
+      }
+    },
+    {
+      "id": "B117",
+      "actor": "SM_Prop_Shipping_Container_022",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B118",
+      "actor": "SM_Bld_Industrial_Medium_011",
+      "candidate_count": 2,
+      "entrance": "本轮往返",
+      "stairs": "本轮往返",
+      "entry_test": "FinalEntries / B118",
+      "stair_test": "FinalStairs / B118up",
+      "street_to_upper_floor": "ConnectedRetry / B118up",
+      "third_person": "TPS / B118",
+      "stair_flights_sampled": 3,
+      "slope_deg": 39.0,
+      "note": "西门无需修改。东侧保留遮挡布。楼梯验证至四层。",
+      "focus_indoor_review": {
+        "floors": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "route_passed": 6,
+        "route_unpassed": 1,
+        "case_handling": {
+          "open_coverage": "一至四层。沿西门进入首层主区及同层通道，补验上层开放房间。",
+          "protected_or_unconfirmed": [
+            "东侧遮挡布",
+            "首层 B118_002、B118_003、B118_004、二层 B118_005 和三层 B118_008 无已证实的本层开放连接。"
+          ],
+          "failed_route_disposition": {
+            "B118-L01-long-hall": "折返路线切入现有楼梯并到了二层。以 B118-L01-hall-floor 沿首层绕行，复测通过。"
+          }
+        },
+        "routes": [
+          "B118-L01-B118_001",
+          "B118-L02-B118_006",
+          "B118-L03-B118_007",
+          "B118-L04-B118_009",
+          "B118-L01-west-door",
+          "B118-L01-hall-floor"
+        ],
+        "unpassed": [
+          "B118-L01-long-hall"
+        ]
+      }
+    },
+    {
+      "id": "B119",
+      "actor": "SM_Bld_Shop_Small_03",
+      "candidate_count": 4,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Bld_Shop_Small_03_Door_01",
+        "SM_Bld_Shop_Small_03_Door_02",
+        "SM_Bld_Shop_Small_03"
+      ]
+    },
+    {
+      "id": "B120",
+      "actor": "SM_Bld_Industrial_Small_013",
+      "candidate_count": 1,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "OtherEntries / B120"
+    },
+    {
+      "id": "B121",
+      "actor": "SM_Prop_Wall_Junk_Container_Entrance_01",
+      "candidate_count": 4,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "OtherEntries / B121"
+    },
+    {
+      "id": "B122",
+      "actor": "SM_Prop_Shipping_Container_028",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B123",
+      "actor": "SM_Prop_Shipping_Container_027",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B124",
+      "actor": "SM_Bld_Commercial_Small_011",
+      "candidate_count": 1,
+      "entrance": "历史过槛",
+      "stairs": "前轮往返"
+    },
+    {
+      "id": "B125",
+      "actor": "SM_Bld_ContainerBridge_01",
+      "candidate_count": 6,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Bld_ContainerBridge_Door_02",
+        "SM_Bld_ContainerBridge_Door_01",
+        "SM_Bld_Crane_Hook_01"
+      ]
+    },
+    {
+      "id": "B126",
+      "actor": "SM_Prop_Shipping_Container_034_7617",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B127",
+      "actor": "SM_Bld_Junk_Shelter_02_3336",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B128",
+      "actor": "SM_Prop_Shipping_Container_0212",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B129",
+      "actor": "SM_Prop_Shipping_Container_035",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B130",
+      "actor": "SM_Bld_Junk_Shelter_01_3333",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B131",
+      "actor": "SM_Bld_Junk_Shelter_011",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B132",
+      "actor": "SM_Bld_Junk_Shelter_03_3131",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B133",
+      "actor": "SM_Bld_Commercial_Medium_01",
+      "candidate_count": 4,
+      "entrance": "历史过槛",
+      "stairs": "本轮往返",
+      "stair_test": "FinalStairs2 / B133up",
+      "stair_flights_sampled": 4,
+      "slope_deg": 39.0,
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 5,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "Shops / B133"
+        ]
+      }
+    },
+    {
+      "id": "B134",
+      "actor": "SM_Prop_Shipping_Container_025",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B135",
+      "actor": "SM_Prop_Shipping_Container_033_7614",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B136",
+      "actor": "SM_Prop_Shipping_Container_026",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B137",
+      "actor": "SM_Bld_Market_Large_01",
+      "candidate_count": 1,
+      "entrance": "历史过槛",
+      "stairs": "无已识别梯段",
+      "focus_indoor_review": {
+        "floors": [
+          1
+        ],
+        "route_passed": 12,
+        "route_unpassed": 0,
+        "case_handling": {
+          "open_coverage": "西门至西侧通道和窄转角，东侧入口至主厅及其内侧营业区域。用实际稳定的室外落脚点复测。",
+          "protected_or_unconfirmed": [
+            "货架、墙体和当前入口边界"
+          ]
+        },
+        "routes": [
+          "B137-L01-B137_001-2",
+          "B137-L01-floor_edge_0",
+          "B137-L01-floor_edge_1",
+          "B137-L01-floor_edge_2",
+          "B137-L01-floor_edge_3",
+          "B137-L01-main-B137_001-0",
+          "B137-L01-main-floor_edge_0",
+          "B137-L01-main-floor_edge_1",
+          "B137-L01-main-floor_edge_2",
+          "B137-L01-main-floor_edge_3",
+          "B137-L01-west-dogleg",
+          "B137-L01-dogleg-precise"
+        ],
+        "unpassed": []
+      }
+    },
+    {
+      "id": "B138",
+      "actor": "SM_Bld_Junk_Shelter_06",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B139",
+      "actor": "SM_Prop_Shipping_Container_029",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B140",
+      "actor": "SM_Bld_Junk_Shelter_05",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B141",
+      "actor": "SM_Bld_Junk_Shelter_031",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B142",
+      "actor": "SM_Bld_Junk_Shelter_04_3341",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B143",
+      "actor": "SM_Bld_HighRise_Large_01_Interior_Base_01",
+      "candidate_count": 10,
+      "entrance": "本轮修复往返",
+      "stairs": "本轮往返",
+      "entry_test": "FinalEntries / B143",
+      "stair_test": "FinalStairs / B143up",
+      "stair_flights_sampled": 10,
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 5,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "HighA / B143"
+        ]
+      }
+    },
+    {
+      "id": "B144",
+      "actor": "SM_Prop_Shipping_Container_036",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B145",
+      "actor": "SM_Prop_Shipping_Container_0211",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B146",
+      "actor": "SM_Prop_Shipping_Container_0210",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B147",
+      "actor": "SM_Prop_Shipping_Container_038",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B148",
+      "actor": "SM_Prop_Shipping_Container_032",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B149",
+      "actor": "SM_Prop_Shipping_Container_023",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B150",
+      "actor": "SM_Prop_Shipping_Container_0311",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B151",
+      "actor": "SM_Prop_Shipping_Container_0312",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B152",
+      "actor": "SM_Prop_Shipping_Container_024",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B153",
+      "actor": "SM_Prop_Shipping_Container_039",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B154",
+      "actor": "SM_Prop_Shipping_Container_0310",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B155",
+      "actor": "SM_Bld_Junk_Shelter_032",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B156",
+      "actor": "SM_Prop_Shipping_Container_0313",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B157",
+      "actor": "SM_Bld_Commercial_Large_011",
+      "candidate_count": 4,
+      "entrance": "历史过槛",
+      "stairs": "本轮往返",
+      "stair_test": "FinalStairs2 / B157up",
+      "stair_flights_sampled": 8,
+      "slope_deg": 39.0,
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 9,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "Offices / B157"
+        ]
+      }
+    },
+    {
+      "id": "B158",
+      "actor": "SM_Bld_Commercial_Small_012",
+      "candidate_count": 1,
+      "entrance": "历史过槛",
+      "stairs": "前轮往返"
+    },
+    {
+      "id": "B159",
+      "actor": "SM_Bld_Commercial_Medium_013",
+      "candidate_count": 4,
+      "entrance": "本轮往返",
+      "stairs": "本轮往返",
+      "entry_test": "Baseline / B159",
+      "stair_test": "FinalStairs2 / B159up",
+      "stair_flights_sampled": 4,
+      "slope_deg": 39.0,
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 5,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "Shops / B159"
+        ]
+      }
+    },
+    {
+      "id": "B160",
+      "actor": "SM_Bld_HighRise_Medium_01_Interior_Base_014",
+      "candidate_count": 7,
+      "entrance": "前轮往返",
+      "stairs": "本轮往返",
+      "stair_test": "FinalStairs / B160up",
+      "stair_flights_sampled": 14,
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 7,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "FinalSpots / B160"
+        ],
+        "boundary": "上一层为损毁楼层，保留原碰撞边界",
+        "local_retest": "SupportRetest_B160"
+      }
+    },
+    {
+      "id": "B161",
+      "actor": "SM_Bld_HighRise_Medium_01_Interior_Base_016",
+      "candidate_count": 5,
+      "entrance": "本轮修复往返",
+      "stairs": "本轮往返",
+      "entry_test": "FinalEntries / B161",
+      "stair_test": "FinalStairs / B161up",
+      "street_to_upper_floor": "Connected / B161up",
+      "additional_upper_test": "UpperWalk / B161up",
+      "third_person": "TPS / B161",
+      "stair_flights_sampled": 14,
+      "note": "南面有台阶的开口通行。北侧保留原地形，未改门框、玻璃或屋顶。",
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 7,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "HighB / B161"
+        ]
+      }
+    },
+    {
+      "id": "B162",
+      "actor": "SM_Bld_Commercial_Large_012",
+      "candidate_count": 4,
+      "entrance": "历史过槛",
+      "stairs": "本轮往返",
+      "stair_test": "FinalStairs2 / B162up",
+      "stair_flights_sampled": 8,
+      "slope_deg": 39.0,
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 9,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "Offices / B162"
+        ]
+      }
+    },
+    {
+      "id": "B163",
+      "actor": "SM_Bld_Military_Tent_Preset_011",
+      "candidate_count": 5,
+      "entrance": "历史过槛",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B164",
+      "actor": "SM_Bld_HighRise_Medium_01_Interior_Base_013",
+      "candidate_count": 5,
+      "entrance": "前轮往返",
+      "stairs": "本轮往返",
+      "stair_test": "FinalStairs / B164up",
+      "stair_flights_sampled": 18,
+      "upper_review": {
+        "from_floor": 1,
+        "to_floor": 9,
+        "status": "开放楼梯连续上下往返",
+        "tests": [
+          "HighC / B164"
+        ]
+      }
+    },
+    {
+      "id": "B165",
+      "actor": "SM_Bld_Industrial_Small_012_3246",
+      "candidate_count": 1,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Bld_Industrial_Small_01_Door_01_3609"
+      ]
+    },
+    {
+      "id": "B166",
+      "actor": "SM_Bld_Market_Medium_011",
+      "candidate_count": 9,
+      "entrance": "历史过槛",
+      "stairs": "无已识别梯段"
+    },
+    {
+      "id": "B167",
+      "actor": "SM_Prop_Wall_Junk_Container_Entrance_01_8045",
+      "candidate_count": 6,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "OtherEntries / B167"
+    },
+    {
+      "id": "B168",
+      "actor": "SM_Prop_Shipping_Container_01_7584",
+      "candidate_count": 8,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Bld_IndustrialWalkway_Preset_01_8630",
+        "SM_Prop_Shipping_Container_Door_03_9425",
+        "SM_Prop_Shipping_Container_Door_04_9427"
+      ]
+    },
+    {
+      "id": "B169",
+      "actor": "SM_Bld_Warehouse_Brick_01",
+      "candidate_count": 10,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "Baseline / B169"
+    },
+    {
+      "id": "B170",
+      "actor": "SM_Bld_Military_Tent_01",
+      "candidate_count": 1,
+      "entrance": "候选保留",
+      "stairs": "无已识别梯段",
+      "sampled_initial_hits": [
+        "SM_Bld_Military_Tent_01"
+      ],
+      "note": "帐篷布遮挡，未改。"
+    },
+    {
+      "id": "B171",
+      "actor": "SM_Bld_Warehouse_Concrete_01",
+      "candidate_count": 10,
+      "entrance": "本轮往返",
+      "stairs": "无已识别梯段",
+      "entry_test": "Baseline / B171"
+    },
+    {
+      "id": "B172",
+      "actor": "SM_Env_Tunnel_Entrance_01",
+      "candidate_count": 0,
+      "entrance": "无候选",
+      "stairs": "无已识别梯段"
+    }
+  ],
+  "upper_review": {
+    "date": "2026-12-13",
+    "buildings": 25,
+    "round_trips": 27,
+    "flights_each_way": 184,
+    "scope": "层数从一层起算。验收终点为最高已测试的完整楼层平台或开放外廊。"
+  },
+  "focus_indoor_review": {
+    "date": "2026-12-13",
+    "building_ids": [
+      "B078",
+      "B004",
+      "B010",
+      "B118",
+      "B100",
+      "B085",
+      "B137",
+      "B111"
+    ],
+    "floor_count": 36,
+    "scope": "重点八栋的开放房间及走廊实走和封闭边界复核。其他编号保留各轮既有状态。",
+    "route_totals": {
+      "passed": 95,
+      "unpassed": 3
+    },
+    "development_status": "关卡碰撞与角色移动的适配已结项"
+  }
+}
